@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.local
+
+# Node
+node_modules/
+
+# Generated prompt batches (the tool writes these into the project root)
+/*.txt
+
+# Converter folder — not part of the published tool
+txt_to_csv/
+
+# Superseded / backup script versions and dev helpers (kept locally, not published)
+spaceship-generator_old.js
+spaceship-generator_v002.js
+code_replace.js
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
